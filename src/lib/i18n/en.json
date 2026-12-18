@@ -1,0 +1,687 @@
+{
+	"brand": {
+		"name": "Bimbel Rawit"
+	},
+	"meta": {
+		"description": "Bimbel Rawit, a tutoring center for primary, middle, and high school students in Tebet, South Jakarta. Small classes of up to 8, experienced tutors, first trial class free."
+	},
+	"lang": {
+		"switch": "Switch language to Bahasa Indonesia",
+		"other": "ID",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Switch to dark mode",
+		"toLight": "Switch to light mode",
+		"system": "System",
+		"light": "Light",
+		"dark": "Dark"
+	},
+	"a11y": {
+		"skipToContent": "Skip to main content",
+		"toggleSidebar": "Open or close the side menu",
+		"closeMenu": "Close menu",
+		"sidebar": "Side menu",
+		"mainNav": "Main navigation",
+		"subNav": "Page sub menu",
+		"breadcrumb": "Breadcrumb",
+		"notifications": "Notifications"
+	},
+	"nav": {
+		"panel": "Admin panel",
+		"home": "Home",
+		"students": "Students",
+		"classes": "Classes and Schedule",
+		"tutors": "Tutors and Pay",
+		"tryout": "Try Outs and Scores",
+		"payments": "Tuition and Payments",
+		"settings": "Settings"
+	},
+	"sub": {
+		"board": "Enrolment board",
+		"trend": "This week",
+		"peak": "Peak hours",
+		"all": "All students",
+		"sd": "Primary (SD)",
+		"smp": "Middle (SMP)",
+		"sma": "High (SMA)",
+		"trial": "Trial class",
+		"allDays": "All classes",
+		"mathSci": "Math and physics",
+		"lang": "Languages",
+		"science": "Science and more",
+		"full": "Full classes",
+		"allTutors": "All tutors",
+		"fullTime": "Full-time",
+		"partTime": "Part-time",
+		"honorPending": "Pay in progress",
+		"allScores": "All scores",
+		"top": "Top three",
+		"allBills": "All invoices",
+		"unpaid": "Unpaid",
+		"late": "Overdue",
+		"paid": "Paid",
+		"profile": "Center profile"
+	},
+	"navbar": {
+		"website": "View website",
+		"profile": "My profile",
+		"logout": "Sign out",
+		"notifications": "Notifications"
+	},
+	"action": {
+		"save": "Save",
+		"saveChanges": "Save changes",
+		"cancel": "Cancel",
+		"close": "Close",
+		"edit": "Edit",
+		"delete": "Delete"
+	},
+	"confirm": {
+		"deleteTitle": "Delete this entry?",
+		"deleteText": "{item} will be removed from the list. This cannot be undone."
+	},
+	"toast": {
+		"saved": "Changes saved.",
+		"created": "New entry added.",
+		"updated": "Entry updated.",
+		"deleted": "Entry deleted."
+	},
+	"validation": {
+		"required": "This field is required.",
+		"email": "Enter a valid email address.",
+		"phone": "Enter a valid phone number.",
+		"minPassword": "At least {min} characters.",
+		"agree": "You need to accept the terms.",
+		"positive": "Enter a number above zero.",
+		"integer": "Enter a whole number, 0 or more.",
+		"score": "Score must be 0 to 100.",
+		"seats": "Enrolled must be 0 to 8."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Password",
+		"showPassword": "Show password",
+		"hidePassword": "Hide password",
+		"fullName": "Full name",
+		"phone": "Phone number"
+	},
+	"table": {
+		"search": "Search...",
+		"empty": "No matching entries yet.",
+		"showing": "Showing {from}-{to} of {total}",
+		"prev": "Previous page",
+		"next": "Next page",
+		"pagination": "Table pagination",
+		"actions": "Actions"
+	},
+	"status": {
+		"aktif": "Active",
+		"trial": "Trial",
+		"cuti": "On leave",
+		"alumni": "Alumni",
+		"lunas": "Paid",
+		"belum": "Unpaid",
+		"terlambat": "Overdue",
+		"sebagian": "Partial",
+		"dibayar": "Paid out",
+		"proses": "In progress",
+		"tertunda": "Delayed",
+		"penuh": "Full",
+		"buka": "Seats open",
+		"tetap": "Full-time",
+		"paruh": "Part-time"
+	},
+	"method": {
+		"transfer": "Transfer",
+		"qris": "QRIS",
+		"tunai": "Cash",
+		"ewallet": "E-wallet",
+		"belum": "None yet"
+	},
+	"day": {
+		"sen": "Mon",
+		"sel": "Tue",
+		"rab": "Wed",
+		"kam": "Thu",
+		"jum": "Fri",
+		"sab": "Sat"
+	},
+	"dayLong": {
+		"sen": "Monday",
+		"sel": "Tuesday",
+		"rab": "Wednesday",
+		"kam": "Thursday",
+		"jum": "Friday",
+		"sab": "Saturday"
+	},
+	"stage": {
+		"daftar": "Registered",
+		"trial": "Trial class",
+		"tunggu": "Awaiting payment",
+		"aktif": "Enrolled"
+	},
+	"group": {
+		"mat": "Math and physics",
+		"bhs": "Languages",
+		"ipa": "Science and more",
+		"penuh": "Full classes"
+	},
+	"error": {
+		"notFound": "Page not found",
+		"description": "The page you are looking for is missing or has moved.",
+		"home": "Back to the website"
+	},
+	"auth": {
+		"backToSite": "Back to website",
+		"demoNote": "Sample screen, nothing is sent to a server.",
+		"login": {
+			"title": "Admin sign in",
+			"subtitle": "For Bimbel Rawit owners and staff.",
+			"remember": "Remember me",
+			"forgot": "Forgot password?",
+			"submit": "Sign in",
+			"noAccount": "New staff?",
+			"register": "Create account",
+			"success": "Signed in. Have a good shift!"
+		},
+		"register": {
+			"title": "Create staff account",
+			"subtitle": "New accounts are approved by the owner.",
+			"center": "Center name",
+			"agree": "I agree to the panel usage rules.",
+			"submit": "Create account",
+			"haveAccount": "Already have an account?",
+			"login": "Sign in",
+			"success": "Account created. Welcome!"
+		},
+		"forgot": {
+			"title": "Forgot password",
+			"subtitle": "We will email you a reset link.",
+			"submit": "Send link",
+			"back": "Back to sign in",
+			"sentTitle": "Check your email",
+			"sentText": "A reset link was sent to {email}."
+		}
+	},
+	"settings": {
+		"profile": "Center profile",
+		"center": "Center name",
+		"appearance": "Appearance",
+		"notifications": "Reminders",
+		"notifLate": "Overdue invoices",
+		"notifTrial": "Trial classes tomorrow",
+		"notifWeekly": "Weekly summary"
+	},
+	"home": {
+		"signups": "Sign-ups, 14 days",
+		"signupsAria": "Bars of daily sign-ups over 14 days",
+		"wait": "Time to confirm",
+		"waitAria": "Line of average time to confirm a sign-up",
+		"days": "days",
+		"target": "Active students",
+		"targetAria": "Ring showing progress to the active student target",
+		"studentsShort": "students",
+		"sppIn": "Tuition in",
+		"sppAria": "Area of daily tuition received",
+		"board": "Enrolment board",
+		"cardsCount": "{n} applicants",
+		"emptyStage": "Nothing yet",
+		"moveTo": "Move to {stage}",
+		"moved": "Moved to {stage}.",
+		"attendance": "Attendance",
+		"attendanceAria": "Stacked bars of daily attendance by level",
+		"thisWeek": "This week",
+		"mix": "Level mix",
+		"mixAria": "Donut of active students by level",
+		"peak": "Room peak hours",
+		"peakAria": "Heatmap of room use by day and hour",
+		"roomUse": "In use",
+		"topTutors": "Busiest tutors",
+		"topTutorsAria": "Ranking of tutor teaching hours",
+		"hoursUnit": "Hours"
+	},
+	"board": {
+		"stage": "Stage",
+		"level": "Level",
+		"grade": "grade",
+		"program": "Program",
+		"fee": "Monthly fee",
+		"parent": "Parent",
+		"phone": "Phone",
+		"registered": "Registered"
+	},
+	"students": {
+		"add": "Add student",
+		"edit": "Edit student",
+		"search": "Search name, ID, parent",
+		"col": {
+			"name": "Student",
+			"level": "Level",
+			"program": "Program",
+			"parent": "Parent",
+			"attendance": "Present",
+			"status": "Status"
+		},
+		"noSchool": "School not set",
+		"active": "Active students",
+		"growthAria": "Line of active students over 12 months",
+		"trial": "Trial classes",
+		"convert": "enrol after",
+		"convertAria": "Ring of trial students who go on to enrol",
+		"attendance": "Avg attendance",
+		"attendanceAria": "Bars of weekly attendance",
+		"byLevel": "By level",
+		"byLevelAria": "Proportion bar of students by level",
+		"allLevels": "All levels",
+		"allStatus": "All statuses",
+		"grade": "Grade"
+	},
+	"classes": {
+		"view": "View",
+		"week": "Weekly",
+		"list": "List",
+		"add": "Add class",
+		"edit": "Edit class",
+		"search": "Search class, tutor, room",
+		"col": {
+			"name": "Class",
+			"level": "Level",
+			"schedule": "Schedule",
+			"room": "Room",
+			"tutor": "Tutor",
+			"seats": "Seats",
+			"status": "Status"
+		},
+		"clash": "Room is taken by {name} at this time.",
+		"occupancy": "Seat occupancy",
+		"occupancyAria": "Ring of class seat occupancy",
+		"seatsUnit": "seats",
+		"full": "Full classes",
+		"fullAria": "Bars of full class count",
+		"perDay": "Classes per day",
+		"perDayAria": "Bars of classes per day",
+		"rooms": "Busiest rooms",
+		"roomsAria": "Ranking of rooms by class count",
+		"noClass": "Empty",
+		"group": "Subject group",
+		"allGroups": "All groups",
+		"subject": "Subject",
+		"day": "Day",
+		"start": "Starts"
+	},
+	"tutors": {
+		"add": "Add tutor",
+		"edit": "Edit tutor",
+		"search": "Search name, subject",
+		"col": {
+			"name": "Tutor",
+			"subject": "Subject",
+			"type": "Type",
+			"hours": "Hours",
+			"honor": "Pay",
+			"status": "Status"
+		},
+		"paid": "Pay for {name} marked as paid.",
+		"totalHonor": "Pay this month",
+		"honorAria": "Area of pay over the last seven months",
+		"unpaid": "Not yet paid",
+		"paidShare": "paid out",
+		"paidShareAria": "Ring of tutors already paid",
+		"hours": "Teaching hours",
+		"hoursAria": "Bars of hours for the top tutors",
+		"mix": "Full and part time",
+		"mixAria": "Proportion bar of full-time and part-time tutors",
+		"allTypes": "All types",
+		"allHonor": "All pay",
+		"pay": "Mark as paid",
+		"rate": "Rate per hour"
+	},
+	"tryout": {
+		"add": "Add score",
+		"edit": "Edit score",
+		"search": "Search student, try out",
+		"col": {
+			"rank": "Rank",
+			"student": "Student",
+			"name": "Try out",
+			"date": "Date",
+			"score": "Score",
+			"delta": "Change"
+		},
+		"avg": "Average score",
+		"avgAria": "Line of average score over six months",
+		"improved": "Improved",
+		"improvedHint": "students up",
+		"improvedAria": "Ring of students whose score went up",
+		"best": "Top score",
+		"top4": "Top four",
+		"top4Aria": "Bars of the four highest scores",
+		"progress": "Score progress",
+		"progressAria": "Lines of average score by level over six months",
+		"allRanks": "All ranks",
+		"top3": "Top three",
+		"prev": "Previous score"
+	},
+	"pay": {
+		"add": "New invoice",
+		"edit": "Edit invoice",
+		"search": "Search student, invoice no.",
+		"col": {
+			"invoice": "Invoice",
+			"student": "Student",
+			"amount": "Amount",
+			"due": "Due date",
+			"method": "Method",
+			"status": "Status"
+		},
+		"markedPaid": "{name}'s invoice marked as paid.",
+		"markPaid": "Mark as paid",
+		"collected": "Collected",
+		"collectedAria": "Ring of tuition collected",
+		"ofBilled": "of",
+		"arrears": "Arrears",
+		"arrearsAria": "Line of arrears over seven weeks",
+		"lateCount": "Overdue invoices",
+		"lateAria": "Bars of overdue invoice count",
+		"methods": "Payment methods",
+		"methodsAria": "Proportion bar of payment methods",
+		"allStatus": "All statuses"
+	},
+	"landing": {
+		"meta": {
+			"title": "Bimbel Rawit: tutoring for primary, middle, and high school in Tebet, South Jakarta"
+		},
+		"nav": {
+			"services": "Classes",
+			"gallery": "Our space",
+			"reviews": "Reviews",
+			"visit": "Visit",
+			"faq": "Questions",
+			"book": "Book a trial class",
+			"bookShort": "Book",
+			"login": "Staff",
+			"staffTitle": "Staff sign in"
+		},
+		"hero": {
+			"where": "Tutoring center in Tebet, South Jakarta",
+			"title": "Bimbel Rawit: tutoring from primary to high school, small classes, better grades.",
+			"text": "Never more than 8 students per class, so tutors know your child by name and by their usual mistakes. The first trial class is free, no strings attached.",
+			"ctaBook": "Book a trial class",
+			"ctaPrice": "See prices",
+			"hours": "Open Monday to Friday 1 pm to 8 pm, Saturday 8 am to 4 pm.",
+			"sign": "Primary, middle, high school",
+			"since": "Since 2014",
+			"visualLabel": "An open notebook with a pencil and eraser on a display stand",
+			"plaque": "6 classrooms. Up to 8 students per class. Prices from Rp 245,000 a month."
+		},
+		"shop": {
+			"title": "Class showcase",
+			"intro": "Pick a level, press Choose on the classes you like, then book the trial. Prices shown are monthly tuition.",
+			"tabsLabel": "Level",
+			"tabs": {
+				"sd": {
+					"name": "SD",
+					"range": "Grades 1-6"
+				},
+				"smp": {
+					"name": "SMP",
+					"range": "Grades 7-9"
+				},
+				"sma": {
+					"name": "SMA",
+					"range": "Grades 10-12"
+				}
+			},
+			"choose": "Choose this class",
+			"chosen": "Chosen",
+			"perMonth": "per month",
+			"perSession": "per session",
+			"note": "One-time registration fee of Rp 100,000. Workbooks and practice sets are included.",
+			"items": {
+				"calis": {
+					"name": "Happy Reading and Counting",
+					"meta": "Grades 1 to 2, twice a week, 60 min",
+					"text": "Reading, writing, and counting through card games and colouring sheets.",
+					"alt": "A child writing on a worksheet with a dotted pencil"
+				},
+				"sdreg": {
+					"name": "Primary Math and Science",
+					"meta": "Grades 3 to 6, twice a week, 90 min",
+					"text": "Fractions, units, and simple science experiments. Small homework, checked together.",
+					"alt": "Two children writing together in one notebook"
+				},
+				"sdujian": {
+					"name": "School Exam Intensive",
+					"meta": "Grade 6, three times a week, 90 min",
+					"text": "Step-by-step practice, short reading drills, and a monthly try out.",
+					"alt": "Two children reading storybooks in a forest"
+				},
+				"smpreg": {
+					"name": "Middle School Math and Science",
+					"meta": "Grades 7 to 9, twice a week, 90 min",
+					"text": "Algebra, solids, electricity, and matter. Word problems are worked through slowly.",
+					"alt": "Two uniformed students posing together in a rice field"
+				},
+				"smpeng": {
+					"name": "Conversational English",
+					"meta": "Grades 7 to 9, twice a week, 90 min",
+					"text": "The first half hour is speaking only, then grammar and listening practice.",
+					"alt": "A group of students discussing around a table with paper and markers"
+				},
+				"smpsma": {
+					"name": "High School Entrance Intensive",
+					"meta": "Grade 9, three times a week, 120 min",
+					"text": "Past paper reviews, time strategy, and advice on choosing a school.",
+					"alt": "A uniformed student smiling at a cafe table"
+				},
+				"smautbk": {
+					"name": "University Entrance Intensive",
+					"meta": "Grade 12, three times a week, 120 min",
+					"text": "Reasoning, math, and literacy. A ranked try out every two weeks.",
+					"alt": "Two students reading a book together in a campus park"
+				},
+				"smamat": {
+					"name": "Advanced Math",
+					"meta": "Grades 10 to 12, twice a week, 120 min",
+					"text": "Trigonometry, limits, and probability with plenty of drills and open Q and A.",
+					"alt": "A group of high school students studying at one table"
+				},
+				"smapriv": {
+					"name": "One-on-One Private Lessons",
+					"meta": "All levels, flexible schedule, 90 min",
+					"text": "Flexible timing, tailored material, and a report after every session.",
+					"alt": "A student smiling with her chin on her hand at a wooden table"
+				}
+			}
+		},
+		"plan": {
+			"title": "Study plan",
+			"count": "{n} classes chosen",
+			"total": "Tuition {total} a month",
+			"remove": "Remove {name} from the plan",
+			"book": "Book the trial class"
+		},
+		"promo": {
+			"title": "Your first trial class is free.",
+			"text": "Come once, join a full class, and take home notes from a placement quiz. Not a fit? No need to enrol and nothing to pay.",
+			"cta": "Claim the free class",
+			"fine": "Available Monday to Saturday.",
+			"bannerLabel": "A trial class banner waving in the breeze",
+			"bannerAlt": "Two children learning to write together"
+		},
+		"gallery": {
+			"title": "Learning at Rawit",
+			"p1": "Rawit began in 2014 with two folding tables in Bu Wulan's living room and five neighbourhood kids. There are six classrooms now, but the rule is the same: eight children at most, so nobody hides in the back row.",
+			"p2": "Our whiteboards are full of scribbles, there is always a five o'clock snack, and every tutor has to know their students' nicknames.",
+			"sign": "Bu Wulan, founder of Rawit",
+			"items": {
+				"g1": {
+					"cap": "High school group work",
+					"alt": "Students working on a project at a long table"
+				},
+				"g2": {
+					"cap": "Afternoon reading",
+					"alt": "Two children reading books among the trees"
+				},
+				"g3": {
+					"cap": "Number writing practice",
+					"alt": "A child's hand writing on a worksheet with a red pencil"
+				},
+				"g4": {
+					"cap": "Group selfie",
+					"alt": "Two uniformed boys taking a photo with a phone"
+				},
+				"g5": {
+					"cap": "Relaxed study in the park",
+					"alt": "Two students reading a book at a park ledge"
+				},
+				"g6": {
+					"cap": "Writing side by side",
+					"alt": "Close-up of two children writing in a notebook"
+				},
+				"g7": {
+					"cap": "A break before the try out",
+					"alt": "A uniformed student smiling at a cafe table"
+				}
+			}
+		},
+		"reviews": {
+			"title": "What parents and long-time students say",
+			"label": "Reviews, scrolling automatically",
+			"items": [
+				{
+					"quote": "Kayla used to dread fractions. Three months at Rawit and she is the one asking for extra problems.",
+					"name": "Bu Ratna",
+					"who": "Kayla's mother, grade 5"
+				},
+				{
+					"quote": "The tutor never rushes. If I do not get it, we redo it with snack prices. Physics went from 58 to 79.",
+					"name": "Dimas",
+					"who": "Grade 11"
+				},
+				{
+					"quote": "I pick him up at six, snack eaten and homework done. That is all I wanted.",
+					"name": "Pak Hendra",
+					"who": "Naufal's father, grade 2"
+				},
+				{
+					"quote": "Monthly try outs showed Alya exactly which parts were weak. Last year she got into SMAN 8.",
+					"name": "Bu Sri",
+					"who": "Alya's mother, middle school alumna"
+				},
+				{
+					"quote": "The class is small so I dare to ask. At school I get shy.",
+					"name": "Nadia",
+					"who": "Grade 9"
+				},
+				{
+					"quote": "Private entrance prep with Kak Rizky, and he moves the schedule when I have school exams.",
+					"name": "Gilang",
+					"who": "Grade 12"
+				},
+				{
+					"quote": "A score report arrives on WhatsApp every month end. Clear what went up and what went down.",
+					"name": "Bu Intan",
+					"who": "Fikri's mother, grade 7"
+				},
+				{
+					"quote": "English class is all talking. My shy daughter now presents in front of her class.",
+					"name": "Pak Agus",
+					"who": "Salsa's father, grade 8"
+				}
+			]
+		},
+		"visit": {
+			"title": "Come by Rawit",
+			"address": "Jl. Tebet Barat Dalam VI No. 14, Tebet, South Jakarta 12810",
+			"nearby": "Five minutes on foot from the station, motorbike parking out front.",
+			"hours": [
+				{
+					"d": "Monday to Friday",
+					"h": "1 pm to 8 pm"
+				},
+				{
+					"d": "Saturday",
+					"h": "8 am to 4 pm"
+				},
+				{
+					"d": "Sunday",
+					"h": "Closed"
+				}
+			],
+			"ctaBook": "Book a trial class",
+			"ctaChat": "Ask on WhatsApp",
+			"mapLabel": "A simple map of Bimbel Rawit in Tebet",
+			"mapSelf": "Bimbel Rawit",
+			"mapStation": "Station",
+			"mapStreet": "Jl. Tebet Barat",
+			"mapRiver": "Canal",
+			"mapPark": "Park"
+		},
+		"faq": {
+			"title": "What parents often ask",
+			"items": [
+				{
+					"q": "Is the first trial class really free?",
+					"a": "Yes. One full session in the class you pick, free and with no obligation to continue. Just bring a notebook and something to write with."
+				},
+				{
+					"q": "How many students are in one class?",
+					"a": "Eight at most. When a class is full we open a parallel class on another day so it never grows."
+				},
+				{
+					"q": "My child is behind on the material. What now?",
+					"a": "The first session includes a 30 minute placement quiz. It becomes the basis for catch-up notes, and there is a free extra hour on Saturday mornings."
+				},
+				{
+					"q": "When is tuition due and how do I pay?",
+					"a": "Between the 1st and 10th of each month. Transfer, QRIS, or cash at the front desk. Receipts are sent on WhatsApp."
+				},
+				{
+					"q": "Is there a try out for my child?",
+					"a": "Yes. A monthly try out for grade 9 and high school students, with scores and rank sent to parents."
+				},
+				{
+					"q": "Can we reschedule if my child is sick or has exams?",
+					"a": "Yes. Tell the front desk at least 3 hours before class and we will find a replacement slot in the same week."
+				}
+			]
+		},
+		"footer": {
+			"tagline": "Small like a chili, big on grades.",
+			"address": "Address",
+			"hours": "Opening hours",
+			"hoursText": "Monday to Friday 1 pm to 8 pm. Saturday 8 am to 4 pm. Closed on Sunday.",
+			"contact": "Contact",
+			"email": "halo@bimbelrawit.id",
+			"social": "Instagram @bimbelrawit",
+			"copy": "2026 Bimbel Rawit, Tebet, South Jakarta.",
+			"staff": "Staff sign in",
+			"credit": "Template by SumberDev"
+		},
+		"book": {
+			"title": "Book a free trial class",
+			"chatTitle": "Ask on WhatsApp",
+			"picked": "Classes you picked",
+			"name": "Student name",
+			"level": "Level",
+			"phone": "Parent WhatsApp number",
+			"slot": "Preferred day",
+			"slots": {
+				"sen": "Monday afternoon",
+				"sel": "Tuesday afternoon",
+				"rab": "Wednesday afternoon",
+				"kam": "Thursday afternoon",
+				"jum": "Friday afternoon",
+				"sab": "Saturday morning"
+			},
+			"message": "Your message",
+			"submit": "Send booking",
+			"sendChat": "Send message",
+			"sent": "Thank you, {name}! The Rawit desk will confirm the schedule on WhatsApp today.",
+			"sentChat": "Message sent, {name}. The desk replies within an hour."
+		}
+	}
+}

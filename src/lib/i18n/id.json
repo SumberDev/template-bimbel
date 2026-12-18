@@ -1,0 +1,687 @@
+{
+	"brand": {
+		"name": "Bimbel Rawit"
+	},
+	"meta": {
+		"description": "Bimbel Rawit, bimbingan belajar SD, SMP, dan SMA di Tebet, Jakarta Selatan. Kelas kecil maksimal 8 siswa, tutor berpengalaman, kelas percobaan pertama gratis."
+	},
+	"lang": {
+		"switch": "Ganti bahasa ke English",
+		"other": "EN",
+		"id": "Bahasa Indonesia",
+		"en": "English"
+	},
+	"theme": {
+		"toDark": "Aktifkan mode gelap",
+		"toLight": "Aktifkan mode terang",
+		"system": "Ikuti sistem",
+		"light": "Terang",
+		"dark": "Gelap"
+	},
+	"a11y": {
+		"skipToContent": "Lewati ke konten utama",
+		"toggleSidebar": "Buka atau tutup menu samping",
+		"closeMenu": "Tutup menu",
+		"sidebar": "Menu samping",
+		"mainNav": "Navigasi utama",
+		"subNav": "Sub menu halaman",
+		"breadcrumb": "Jejak halaman",
+		"notifications": "Notifikasi"
+	},
+	"nav": {
+		"panel": "Panel admin",
+		"home": "Beranda",
+		"students": "Siswa",
+		"classes": "Kelas dan Jadwal",
+		"tutors": "Tutor dan Honor",
+		"tryout": "Try Out dan Nilai",
+		"payments": "SPP dan Pembayaran",
+		"settings": "Pengaturan"
+	},
+	"sub": {
+		"board": "Papan pendaftaran",
+		"trend": "Tren minggu ini",
+		"peak": "Jam sibuk",
+		"all": "Semua siswa",
+		"sd": "Jenjang SD",
+		"smp": "Jenjang SMP",
+		"sma": "Jenjang SMA",
+		"trial": "Kelas percobaan",
+		"allDays": "Semua kelas",
+		"mathSci": "Hitung dan fisika",
+		"lang": "Bahasa",
+		"science": "IPA dan lainnya",
+		"full": "Kelas penuh",
+		"allTutors": "Semua tutor",
+		"fullTime": "Tutor tetap",
+		"partTime": "Tutor paruh waktu",
+		"honorPending": "Honor diproses",
+		"allScores": "Semua nilai",
+		"top": "Tiga besar",
+		"allBills": "Semua tagihan",
+		"unpaid": "Belum bayar",
+		"late": "Terlambat",
+		"paid": "Lunas",
+		"profile": "Profil lembaga"
+	},
+	"navbar": {
+		"website": "Lihat website",
+		"profile": "Profil saya",
+		"logout": "Keluar",
+		"notifications": "Notifikasi"
+	},
+	"action": {
+		"save": "Simpan",
+		"saveChanges": "Simpan perubahan",
+		"cancel": "Batal",
+		"close": "Tutup",
+		"edit": "Ubah",
+		"delete": "Hapus"
+	},
+	"confirm": {
+		"deleteTitle": "Hapus data ini?",
+		"deleteText": "Data {item} akan dihapus dari daftar. Tindakan ini tidak dapat dibatalkan."
+	},
+	"toast": {
+		"saved": "Perubahan berhasil disimpan.",
+		"created": "Data baru berhasil ditambahkan.",
+		"updated": "Data berhasil diperbarui.",
+		"deleted": "Data berhasil dihapus."
+	},
+	"validation": {
+		"required": "Wajib diisi.",
+		"email": "Masukkan alamat email yang valid.",
+		"phone": "Masukkan nomor telepon yang valid.",
+		"minPassword": "Minimal {min} karakter.",
+		"agree": "Anda perlu menyetujui ketentuan.",
+		"positive": "Masukkan angka lebih dari nol.",
+		"integer": "Masukkan bilangan bulat 0 atau lebih.",
+		"score": "Nilai harus 0 sampai 100.",
+		"seats": "Peserta harus 0 sampai 8."
+	},
+	"form": {
+		"email": "Email",
+		"password": "Kata sandi",
+		"showPassword": "Tampilkan kata sandi",
+		"hidePassword": "Sembunyikan kata sandi",
+		"fullName": "Nama lengkap",
+		"phone": "Nomor telepon"
+	},
+	"table": {
+		"search": "Cari...",
+		"empty": "Belum ada data yang cocok.",
+		"showing": "Menampilkan {from}-{to} dari {total}",
+		"prev": "Halaman sebelumnya",
+		"next": "Halaman berikutnya",
+		"pagination": "Navigasi halaman tabel",
+		"actions": "Aksi"
+	},
+	"status": {
+		"aktif": "Aktif",
+		"trial": "Percobaan",
+		"cuti": "Cuti",
+		"alumni": "Alumni",
+		"lunas": "Lunas",
+		"belum": "Belum bayar",
+		"terlambat": "Terlambat",
+		"sebagian": "Sebagian",
+		"dibayar": "Sudah dibayar",
+		"proses": "Diproses",
+		"tertunda": "Tertunda",
+		"penuh": "Penuh",
+		"buka": "Ada kursi",
+		"tetap": "Tetap",
+		"paruh": "Paruh waktu"
+	},
+	"method": {
+		"transfer": "Transfer",
+		"qris": "QRIS",
+		"tunai": "Tunai",
+		"ewallet": "Dompet digital",
+		"belum": "Belum ada"
+	},
+	"day": {
+		"sen": "Sen",
+		"sel": "Sel",
+		"rab": "Rab",
+		"kam": "Kam",
+		"jum": "Jum",
+		"sab": "Sab"
+	},
+	"dayLong": {
+		"sen": "Senin",
+		"sel": "Selasa",
+		"rab": "Rabu",
+		"kam": "Kamis",
+		"jum": "Jumat",
+		"sab": "Sabtu"
+	},
+	"stage": {
+		"daftar": "Mendaftar",
+		"trial": "Kelas percobaan",
+		"tunggu": "Menunggu bayar",
+		"aktif": "Resmi aktif"
+	},
+	"group": {
+		"mat": "Hitung dan fisika",
+		"bhs": "Bahasa",
+		"ipa": "IPA dan lainnya",
+		"penuh": "Kelas penuh"
+	},
+	"error": {
+		"notFound": "Halaman tidak ditemukan",
+		"description": "Halaman yang Anda cari tidak tersedia atau sudah dipindahkan.",
+		"home": "Kembali ke website"
+	},
+	"auth": {
+		"backToSite": "Kembali ke website",
+		"demoNote": "Tampilan contoh, data tidak dikirim ke server.",
+		"login": {
+			"title": "Masuk panel admin",
+			"subtitle": "Untuk pemilik dan staf Bimbel Rawit.",
+			"remember": "Ingat saya",
+			"forgot": "Lupa kata sandi?",
+			"submit": "Masuk",
+			"noAccount": "Staf baru?",
+			"register": "Buat akun",
+			"success": "Berhasil masuk. Selamat bekerja!"
+		},
+		"register": {
+			"title": "Buat akun staf",
+			"subtitle": "Akun baru disetujui pemilik.",
+			"center": "Nama lembaga",
+			"agree": "Saya setuju dengan tata tertib penggunaan panel.",
+			"submit": "Buat akun",
+			"haveAccount": "Sudah punya akun?",
+			"login": "Masuk",
+			"success": "Akun dibuat. Selamat datang!"
+		},
+		"forgot": {
+			"title": "Lupa kata sandi",
+			"subtitle": "Kami kirim tautan atur ulang ke email Anda.",
+			"submit": "Kirim tautan",
+			"back": "Kembali ke halaman masuk",
+			"sentTitle": "Cek email Anda",
+			"sentText": "Tautan atur ulang dikirim ke {email}."
+		}
+	},
+	"settings": {
+		"profile": "Profil lembaga",
+		"center": "Nama lembaga",
+		"appearance": "Tampilan",
+		"notifications": "Pengingat",
+		"notifLate": "Tagihan terlambat",
+		"notifTrial": "Kelas percobaan besok",
+		"notifWeekly": "Ringkasan mingguan"
+	},
+	"home": {
+		"signups": "Pendaftar 14 hari",
+		"signupsAria": "Batang pendaftar per hari selama 14 hari",
+		"wait": "Waktu konfirmasi",
+		"waitAria": "Garis rata-rata waktu konfirmasi pendaftaran",
+		"days": "hari",
+		"target": "Siswa aktif",
+		"targetAria": "Cincin capaian target siswa aktif",
+		"studentsShort": "siswa",
+		"sppIn": "SPP masuk",
+		"sppAria": "Area SPP masuk per hari",
+		"board": "Papan pendaftaran",
+		"cardsCount": "{n} pendaftar",
+		"emptyStage": "Belum ada",
+		"moveTo": "Pindah ke {stage}",
+		"moved": "Dipindah ke {stage}.",
+		"attendance": "Kehadiran",
+		"attendanceAria": "Batang bertumpuk kehadiran per hari menurut jenjang",
+		"thisWeek": "Minggu ini",
+		"mix": "Komposisi jenjang",
+		"mixAria": "Donat komposisi siswa aktif per jenjang",
+		"peak": "Jam sibuk ruang",
+		"peakAria": "Peta panas pemakaian ruang menurut hari dan jam",
+		"roomUse": "Terpakai",
+		"topTutors": "Tutor terajin",
+		"topTutorsAria": "Peringkat jam mengajar tutor",
+		"hoursUnit": "Jam"
+	},
+	"board": {
+		"stage": "Tahap",
+		"level": "Jenjang",
+		"grade": "kelas",
+		"program": "Program",
+		"fee": "SPP per bulan",
+		"parent": "Orang tua",
+		"phone": "Telepon",
+		"registered": "Mendaftar"
+	},
+	"students": {
+		"add": "Tambah siswa",
+		"edit": "Ubah siswa",
+		"search": "Cari nama, ID, orang tua",
+		"col": {
+			"name": "Siswa",
+			"level": "Jenjang",
+			"program": "Program",
+			"parent": "Orang tua",
+			"attendance": "Hadir",
+			"status": "Status"
+		},
+		"noSchool": "Sekolah belum diisi",
+		"active": "Siswa aktif",
+		"growthAria": "Garis jumlah siswa aktif 12 bulan",
+		"trial": "Kelas percobaan",
+		"convert": "jadi siswa",
+		"convertAria": "Cincin persentase percobaan yang lanjut daftar",
+		"attendance": "Rata-rata hadir",
+		"attendanceAria": "Batang kehadiran mingguan",
+		"byLevel": "Per jenjang",
+		"byLevelAria": "Bar proporsi siswa per jenjang",
+		"allLevels": "Semua jenjang",
+		"allStatus": "Semua status",
+		"grade": "Kelas"
+	},
+	"classes": {
+		"view": "Tampilan",
+		"week": "Mingguan",
+		"list": "Daftar",
+		"add": "Tambah kelas",
+		"edit": "Ubah kelas",
+		"search": "Cari kelas, tutor, ruang",
+		"col": {
+			"name": "Kelas",
+			"level": "Jenjang",
+			"schedule": "Jadwal",
+			"room": "Ruang",
+			"tutor": "Tutor",
+			"seats": "Kursi",
+			"status": "Status"
+		},
+		"clash": "Ruang sudah dipakai {name} di jam ini.",
+		"occupancy": "Okupansi kursi",
+		"occupancyAria": "Cincin okupansi kursi kelas",
+		"seatsUnit": "kursi",
+		"full": "Kelas penuh",
+		"fullAria": "Batang jumlah kelas penuh",
+		"perDay": "Kelas per hari",
+		"perDayAria": "Batang jumlah kelas per hari",
+		"rooms": "Ruang terpadat",
+		"roomsAria": "Peringkat ruang menurut jumlah kelas",
+		"noClass": "Kosong",
+		"group": "Kelompok mapel",
+		"allGroups": "Semua kelompok",
+		"subject": "Mata pelajaran",
+		"day": "Hari",
+		"start": "Mulai"
+	},
+	"tutors": {
+		"add": "Tambah tutor",
+		"edit": "Ubah tutor",
+		"search": "Cari nama, mapel",
+		"col": {
+			"name": "Tutor",
+			"subject": "Mapel",
+			"type": "Tipe",
+			"hours": "Jam",
+			"honor": "Honor",
+			"status": "Status"
+		},
+		"paid": "Honor {name} ditandai sudah dibayar.",
+		"totalHonor": "Honor bulan ini",
+		"honorAria": "Area honor tujuh bulan terakhir",
+		"unpaid": "Belum dibayar",
+		"paidShare": "sudah cair",
+		"paidShareAria": "Cincin tutor yang honornya sudah dibayar",
+		"hours": "Jam mengajar",
+		"hoursAria": "Batang jam mengajar tutor teratas",
+		"mix": "Tetap dan paruh",
+		"mixAria": "Bar proporsi tutor tetap dan paruh waktu",
+		"allTypes": "Semua tipe",
+		"allHonor": "Semua honor",
+		"pay": "Tandai dibayar",
+		"rate": "Tarif per jam"
+	},
+	"tryout": {
+		"add": "Tambah nilai",
+		"edit": "Ubah nilai",
+		"search": "Cari siswa, try out",
+		"col": {
+			"rank": "Peringkat",
+			"student": "Siswa",
+			"name": "Try out",
+			"date": "Tanggal",
+			"score": "Nilai",
+			"delta": "Selisih"
+		},
+		"avg": "Rata-rata nilai",
+		"avgAria": "Garis rata-rata nilai enam bulan",
+		"improved": "Nilai naik",
+		"improvedHint": "siswa naik",
+		"improvedAria": "Cincin siswa yang nilainya naik",
+		"best": "Nilai tertinggi",
+		"top4": "Empat terbaik",
+		"top4Aria": "Bar empat nilai tertinggi",
+		"progress": "Perkembangan nilai",
+		"progressAria": "Garis rata-rata nilai per jenjang selama enam bulan",
+		"allRanks": "Semua peringkat",
+		"top3": "Tiga besar",
+		"prev": "Nilai sebelumnya"
+	},
+	"pay": {
+		"add": "Buat tagihan",
+		"edit": "Ubah tagihan",
+		"search": "Cari siswa, nomor tagihan",
+		"col": {
+			"invoice": "Tagihan",
+			"student": "Siswa",
+			"amount": "Jumlah",
+			"due": "Jatuh tempo",
+			"method": "Metode",
+			"status": "Status"
+		},
+		"markedPaid": "Tagihan {name} ditandai lunas.",
+		"markPaid": "Tandai lunas",
+		"collected": "Terkumpul",
+		"collectedAria": "Cincin persentase SPP terkumpul",
+		"ofBilled": "dari",
+		"arrears": "Tunggakan",
+		"arrearsAria": "Garis tunggakan tujuh minggu",
+		"lateCount": "Tagihan terlambat",
+		"lateAria": "Batang jumlah tagihan terlambat",
+		"methods": "Metode bayar",
+		"methodsAria": "Bar proporsi metode pembayaran",
+		"allStatus": "Semua status"
+	},
+	"landing": {
+		"meta": {
+			"title": "Bimbel Rawit: les SD, SMP, SMA di Tebet, Jakarta Selatan"
+		},
+		"nav": {
+			"services": "Kelas",
+			"gallery": "Suasana",
+			"reviews": "Ulasan",
+			"visit": "Lokasi",
+			"faq": "Tanya jawab",
+			"book": "Daftar kelas percobaan",
+			"bookShort": "Daftar",
+			"login": "Masuk",
+			"staffTitle": "Masuk panel admin untuk staf"
+		},
+		"hero": {
+			"where": "Bimbingan belajar di Tebet, Jakarta Selatan",
+			"title": "Bimbel Rawit: les SD sampai SMA, kelas kecil, nilai naik.",
+			"text": "Satu kelas paling banyak 8 siswa, jadi tutor hafal nama dan kebiasaan salah hitung anak Anda. Kelas percobaan pertama gratis, tanpa kewajiban lanjut.",
+			"ctaBook": "Daftar kelas percobaan",
+			"ctaPrice": "Lihat daftar harga",
+			"hours": "Buka Senin sampai Jumat 13.00 sampai 20.00, Sabtu 08.00 sampai 16.00.",
+			"sign": "Les SD, SMP, SMA",
+			"since": "Sejak 2014",
+			"visualLabel": "Buku tulis terbuka dengan pensil dan penghapus di atas podium",
+			"plaque": "6 ruang kelas. Maksimal 8 siswa per kelas. Harga mulai Rp 245.000 per bulan."
+		},
+		"shop": {
+			"title": "Etalase kelas",
+			"intro": "Pilih jenjang, tekan Pilih pada kelas yang cocok, lalu daftarkan kelas percobaannya. Harga di bawah adalah SPP bulanan.",
+			"tabsLabel": "Jenjang",
+			"tabs": {
+				"sd": {
+					"name": "SD",
+					"range": "Kelas 1-6"
+				},
+				"smp": {
+					"name": "SMP",
+					"range": "Kelas 7-9"
+				},
+				"sma": {
+					"name": "SMA",
+					"range": "Kelas 10-12"
+				}
+			},
+			"choose": "Pilih kelas ini",
+			"chosen": "Sudah dipilih",
+			"perMonth": "per bulan",
+			"perSession": "per pertemuan",
+			"note": "Biaya pendaftaran Rp 100.000 sekali saja. Modul dan latihan soal sudah termasuk.",
+			"items": {
+				"calis": {
+					"name": "Calistung Ceria",
+					"meta": "Kelas 1 sampai 2, 2x seminggu, 60 menit",
+					"text": "Membaca, menulis, dan berhitung lewat permainan kartu dan lembar mewarnai.",
+					"alt": "Anak menulis di lembar latihan dengan pensil bermotif titik"
+				},
+				"sdreg": {
+					"name": "Matematika dan IPA SD",
+					"meta": "Kelas 3 sampai 6, 2x seminggu, 90 menit",
+					"text": "Pecahan, satuan, dan percobaan IPA sederhana. Ada PR kecil yang dikoreksi bersama.",
+					"alt": "Dua anak menulis bersama di satu buku tulis"
+				},
+				"sdujian": {
+					"name": "Intensif Ujian Sekolah",
+					"meta": "Kelas 6, 3x seminggu, 90 menit",
+					"text": "Latihan soal bertahap, bacaan pendek, dan try out sebulan sekali.",
+					"alt": "Dua anak membaca buku cerita di tengah hutan"
+				},
+				"smpreg": {
+					"name": "Matematika dan IPA SMP",
+					"meta": "Kelas 7 sampai 9, 2x seminggu, 90 menit",
+					"text": "Aljabar, bangun ruang, listrik, dan zat. Soal cerita dibahas pelan sampai paham.",
+					"alt": "Dua siswa berseragam berfoto bersama di sawah"
+				},
+				"smpeng": {
+					"name": "Bahasa Inggris Ngobrol",
+					"meta": "Kelas 7 sampai 9, 2x seminggu, 90 menit",
+					"text": "Setengah jam pertama wajib ngobrol, sisanya tata bahasa dan latihan menyimak.",
+					"alt": "Sekelompok siswa berdiskusi di meja dengan kertas dan spidol"
+				},
+				"smpsma": {
+					"name": "Intensif Masuk SMA Favorit",
+					"meta": "Kelas 9, 3x seminggu, 120 menit",
+					"text": "Bedah soal tahun lalu, strategi waktu, dan konsultasi memilih sekolah.",
+					"alt": "Siswi berseragam duduk di kafe sambil tersenyum"
+				},
+				"smautbk": {
+					"name": "Intensif UTBK Saintek dan Soshum",
+					"meta": "Kelas 12, 3x seminggu, 120 menit",
+					"text": "Penalaran, matematika, dan literasi. Try out dua minggu sekali dengan peringkat.",
+					"alt": "Dua mahasiswa duduk membaca buku bersama di taman kampus"
+				},
+				"smamat": {
+					"name": "Matematika Peminatan",
+					"meta": "Kelas 10 sampai 12, 2x seminggu, 120 menit",
+					"text": "Trigonometri, limit, dan peluang dengan banyak latihan dan sesi tanya bebas.",
+					"alt": "Kelompok siswa SMA belajar bersama di satu meja"
+				},
+				"smapriv": {
+					"name": "Privat Satu Tutor Satu Siswa",
+					"meta": "Semua jenjang, jadwal fleksibel, 90 menit",
+					"text": "Jadwal bisa digeser, materi sesuai kebutuhan, laporan tiap pertemuan.",
+					"alt": "Siswi tersenyum sambil menopang dagu di meja kayu"
+				}
+			}
+		},
+		"plan": {
+			"title": "Rencana belajar",
+			"count": "{n} kelas dipilih",
+			"total": "SPP {total} per bulan",
+			"remove": "Hapus {name} dari rencana",
+			"book": "Daftar kelas percobaan"
+		},
+		"promo": {
+			"title": "Kelas percobaan pertama gratis.",
+			"text": "Datang satu kali, ikut kelas penuh, bawa pulang catatan hasil tes awal. Tidak cocok? Tidak perlu daftar lanjut dan tidak ada biaya apa pun.",
+			"cta": "Ambil jatah gratis",
+			"fine": "Tersedia setiap Senin sampai Sabtu.",
+			"bannerLabel": "Spanduk kelas percobaan berkibar tertiup angin",
+			"bannerAlt": "Dua anak belajar menulis bersama"
+		},
+		"gallery": {
+			"title": "Suasana belajar di Rawit",
+			"p1": "Rawit mulai tahun 2014 dari dua meja lipat di ruang tamu Bu Wulan, dengan lima murid tetangga. Sekarang ada enam ruang kelas, tetapi aturannya masih sama: paling banyak delapan anak, supaya tidak ada yang sembunyi di bangku belakang.",
+			"p2": "Papan tulis kami penuh coretan, camilan jam lima selalu ada, dan setiap tutor wajib hafal nama panggilan siswanya.",
+			"sign": "Bu Wulan, pendiri Rawit",
+			"items": {
+				"g1": {
+					"cap": "Kerja kelompok kelas SMA",
+					"alt": "Siswa mengerjakan proyek bersama di meja panjang"
+				},
+				"g2": {
+					"cap": "Jam baca sore",
+					"alt": "Dua anak membaca buku di tengah rimbun pohon"
+				},
+				"g3": {
+					"cap": "Latihan menulis angka",
+					"alt": "Tangan anak menulis di lembar latihan dengan pensil merah"
+				},
+				"g4": {
+					"cap": "Foto bareng",
+					"alt": "Dua anak berseragam berfoto bersama dengan ponsel"
+				},
+				"g5": {
+					"cap": "Belajar santai di taman",
+					"alt": "Pasangan siswa membaca buku di tepi taman"
+				},
+				"g6": {
+					"cap": "Menulis berdampingan",
+					"alt": "Dua anak menulis di buku tulis dari dekat"
+				},
+				"g7": {
+					"cap": "Istirahat sebelum try out",
+					"alt": "Siswi berseragam tersenyum di meja kafe"
+				}
+			}
+		},
+		"reviews": {
+			"title": "Kata orang tua dan siswa yang sudah lama di Rawit",
+			"label": "Daftar ulasan, bergulir otomatis",
+			"items": [
+				{
+					"quote": "Dulu Kayla takut pecahan. Tiga bulan di Rawit, dia yang minta soal tambahan.",
+					"name": "Bu Ratna",
+					"who": "Ibu Kayla, kelas 5 SD"
+				},
+				{
+					"quote": "Tutornya nggak ngebut. Kalau belum ngerti diulang pakai contoh jajanan. Fisika naik dari 58 ke 79.",
+					"name": "Dimas",
+					"who": "Kelas 11 SMA"
+				},
+				{
+					"quote": "Jemput jam enam sore, anak sudah makan camilan dan PR-nya beres. Itu yang saya cari.",
+					"name": "Pak Hendra",
+					"who": "Ayah Naufal, kelas 2 SD"
+				},
+				{
+					"quote": "Try out tiap bulan bikin Alya tahu bagian mana yang masih bolong. Tahun lalu dia masuk SMAN 8.",
+					"name": "Bu Sri",
+					"who": "Ibu Alya, alumni SMP"
+				},
+				{
+					"quote": "Kelasnya kecil jadi berani tanya. Di sekolah saya malu.",
+					"name": "Nadia",
+					"who": "Kelas 9 SMP"
+				},
+				{
+					"quote": "Privat UTBK sama Kak Rizky, jadwalnya bisa digeser kalau saya ada ujian sekolah.",
+					"name": "Gilang",
+					"who": "Kelas 12 SMA"
+				},
+				{
+					"quote": "Laporan nilai dikirim ke WhatsApp tiap akhir bulan. Jelas mana yang naik, mana yang turun.",
+					"name": "Bu Intan",
+					"who": "Ibu Fikri, kelas 7 SMP"
+				},
+				{
+					"quote": "Kelas Inggrisnya ngobrol terus. Anak saya yang pemalu sekarang berani presentasi.",
+					"name": "Pak Agus",
+					"who": "Ayah Salsa, kelas 8 SMP"
+				}
+			]
+		},
+		"visit": {
+			"title": "Mampir ke Rawit",
+			"address": "Jl. Tebet Barat Dalam VI No. 14, Tebet, Jakarta Selatan 12810",
+			"nearby": "Lima menit jalan kaki dari stasiun, parkir motor di depan.",
+			"hours": [
+				{
+					"d": "Senin sampai Jumat",
+					"h": "13.00 sampai 20.00"
+				},
+				{
+					"d": "Sabtu",
+					"h": "08.00 sampai 16.00"
+				},
+				{
+					"d": "Minggu",
+					"h": "Tutup"
+				}
+			],
+			"ctaBook": "Daftar kelas percobaan",
+			"ctaChat": "Tanya lewat WhatsApp",
+			"mapLabel": "Peta sederhana lokasi Bimbel Rawit di Tebet",
+			"mapSelf": "Bimbel Rawit",
+			"mapStation": "Stasiun",
+			"mapStreet": "Jl. Tebet Barat",
+			"mapRiver": "Kali",
+			"mapPark": "Taman"
+		},
+		"faq": {
+			"title": "Pertanyaan yang sering ditanyakan orang tua",
+			"items": [
+				{
+					"q": "Benar kelas percobaan pertama gratis?",
+					"a": "Benar. Satu kali pertemuan penuh di kelas pilihan Anda, tanpa biaya dan tanpa kewajiban lanjut. Cukup bawa buku catatan dan alat tulis."
+				},
+				{
+					"q": "Satu kelas isinya berapa siswa?",
+					"a": "Paling banyak 8. Kalau sudah penuh, kami buka kelas paralel di hari lain supaya jumlahnya tidak bertambah."
+				},
+				{
+					"q": "Anak saya tertinggal materi, bagaimana?",
+					"a": "Di pertemuan pertama ada tes awal 30 menit. Hasilnya jadi dasar catatan materi susulan, dan ada jam tambahan Sabtu pagi tanpa biaya."
+				},
+				{
+					"q": "Kapan bayar SPP dan lewat apa?",
+					"a": "Setiap tanggal 1 sampai 10. Bisa transfer, QRIS, atau tunai di meja depan. Kuitansi dikirim ke WhatsApp."
+				},
+				{
+					"q": "Ada try out untuk anak saya?",
+					"a": "Ada. Try out sebulan sekali untuk SMP kelas 9 dan SMA, hasil dan peringkatnya dikirim ke orang tua."
+				},
+				{
+					"q": "Bisa ganti jadwal kalau anak sakit atau ada ujian?",
+					"a": "Bisa. Kabari admin minimal 3 jam sebelum kelas, kami carikan jadwal pengganti di minggu yang sama."
+				}
+			]
+		},
+		"footer": {
+			"tagline": "Kecil-kecil cabai rawit, nilainya yang pedas.",
+			"address": "Alamat",
+			"hours": "Jam buka",
+			"hoursText": "Senin sampai Jumat 13.00 sampai 20.00. Sabtu 08.00 sampai 16.00. Minggu tutup.",
+			"contact": "Kontak",
+			"email": "halo@bimbelrawit.id",
+			"social": "Instagram @bimbelrawit",
+			"copy": "2026 Bimbel Rawit, Tebet, Jakarta Selatan.",
+			"staff": "Masuk staf",
+			"credit": "Template oleh SumberDev"
+		},
+		"book": {
+			"title": "Daftar kelas percobaan gratis",
+			"chatTitle": "Tanya lewat WhatsApp",
+			"picked": "Kelas yang Anda pilih",
+			"name": "Nama siswa",
+			"level": "Jenjang",
+			"phone": "Nomor WhatsApp orang tua",
+			"slot": "Hari yang diinginkan",
+			"slots": {
+				"sen": "Senin sore",
+				"sel": "Selasa sore",
+				"rab": "Rabu sore",
+				"kam": "Kamis sore",
+				"jum": "Jumat sore",
+				"sab": "Sabtu pagi"
+			},
+			"message": "Pesan Anda",
+			"submit": "Kirim pendaftaran",
+			"sendChat": "Kirim pesan",
+			"sent": "Terima kasih, {name}! Admin Rawit mengabari jadwalnya lewat WhatsApp hari ini.",
+			"sentChat": "Pesan terkirim, {name}. Admin membalas paling lambat satu jam."
+		}
+	}
+}
